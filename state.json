@@ -1,0 +1,31 @@
+{
+  "default_lang": "en",
+  "auto_notify": true,
+  "pending_replies": {
+    "241747": {
+      "chat_id": 8657426439,
+      "sender_id": 8657426439,
+      "sender_name": "Tạp Hóa Thỏ Mập 🐰 (@taphoathomap_bot)",
+      "original_msg_id": 241746
+    },
+    "241749": {
+      "chat_id": 8657426439,
+      "sender_id": 8657426439,
+      "sender_name": "Tạp Hóa Thỏ Mập 🐰 (@taphoathomap_bot)",
+      "original_msg_id": 241748
+    },
+    "241752": {
+      "chat_id": 8250968424,
+      "sender_id": 8250968424,
+      "sender_name": "Vua Bán Lỗ Bot – [Auto Oder 24/7] (@VuaBanLo_bot)",
+      "original_msg_id": 241751
+    },
+    "241756": {
+      "chat_id": 8685903615,
+      "sender_id": 8685903615,
+      "sender_name": "CheapLuxuryAI_bot – Premium Tools, Lowest Prices (@CheapLuxuryAI_bot)",
+      "original_msg_id": 241755
+    }
+  },
+  "incoming_mode": "saved"
+}
